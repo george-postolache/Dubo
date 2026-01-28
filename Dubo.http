@@ -1,0 +1,6 @@
+@Dubo_HostAddress = http://localhost:5095
+
+GET {{Dubo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
